@@ -1,5 +1,5 @@
-Travel Agency
-Project description:
+# Travel Agency
+## Project description:
 Travel Agency needs a system for online holidays booking. The system should store information about these entities:
 Trip - date from, date to, destination, number of available trips, assigned Excursions the clients could make on this trip
 Excursion - date and duration, description, destination, price
